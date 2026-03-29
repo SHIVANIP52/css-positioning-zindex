@@ -1,0 +1,58 @@
+.container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  background-color: brown;
+}
+
+.box1 {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  top: 50px;
+  left: 50px;
+  line-height: 200px;
+  text-align: center;
+  z-index: 1;
+  color: white;
+}
+
+.circle {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  border-radius: 50%;
+  top: 50px;
+  left: 50px;
+  line-height: 100px;
+  text-align: center;
+  color: white;
+}
+
+.box1-layer {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background-color: blue;
+  z-index: 5;
+  top: 100px;
+  left: 100px;
+  line-height: 150px;
+  text-align: center;
+  color: white;
+}
+
+.box2-layer {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  z-index: 10;
+  top: 130px;
+  left: 130px;
+  line-height: 100px;
+  text-align: center;
+  color: white;
+}
